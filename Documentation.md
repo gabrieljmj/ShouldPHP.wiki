@@ -111,6 +111,9 @@ The execetion of all tests are made with a console command. After executing, in 
 ```
 php vendor/bin/should excute test.php
 ```
+<div style="text-align: center;"><img src="http://i.imgur.com/1n9zBaP.png"/></div>
+*Yes, I use Windows. Judge me.*
+
 #### should.json
 The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The can, in the truth, may have any name, but have to be JSON and to have ```ambients``` index. 
 ```json
