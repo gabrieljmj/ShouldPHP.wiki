@@ -115,7 +115,7 @@ php vendor/bin/should excute test.php
 *Yes, I use Windows. Judge me.*
 
 #### should.json
-The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The can, in the truth, may have any name, but have to be JSON and to have ```ambients``` index. 
+The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The file, in the truth, may have any name, but have to be JSON and to have ```ambients``` index. 
 ```json
 {
     "ambients": [
