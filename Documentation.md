@@ -3,6 +3,8 @@
 * [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#instalation)
 * [How it works?](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#how-it-works)
 * [Assertions](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions)
+* [Options](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#options)
+* [Executing tests](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#executing-tests)
 
 ## Basic requirements
 To use **ShouldPHP** you must have this requirements:
@@ -102,3 +104,38 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 | ```TypeHinting::CALL``` | Callable type |
 | ```TypeHinting::ANYTHING``` | Does not have a determined type |
 | ```TypeHinting::INSTANCE_OF``` | Instance of some class or interface determined by the static method ```TypeHinting::anInstanceOf($class)```. |
+
+## Executing tests
+
+The execetion of all tests are made with a console command. After executing, in the console will appear a little report. If some test fail, the report will explain why.
+```
+php vendor/bin/should excute test.php
+```
+#### should.json
+The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The can, in the truth, may have any name, but have to be JSON and to have ```ambients``` index. 
+```json
+{
+    "ambients": [
+        "test.php",
+        "Test\\UserAmbient",
+        "tests/"
+    ]
+}
+```
+**Console:**
+```
+php vendor/bin/should execute shoul.json
+```
+
+#### Explaining by the example
+| Local | Description |
+| :---- | :---------- |
+| ```test.php``` | Executes a file that return an instance of an ambient. |
+| ```Test\\UserAmbient``` | Executes all test methods from an ambient custom object. In the console you have to use ```/``` instead ```\```. Like that: ```php vendor/bin/should excute Test/Ambient```. |
+| ```tests/``` | Executes all ambient files of a directory. You have to put ```/``` in the end of the directory name both console and JSON. |
+
+### Saving the report logs
+To save the report logs, add the option ```-s|--save```to the execution follow by the logs file:
+```
+php vendor/bin/should execute should.json -s "tests.log"
+``` 
