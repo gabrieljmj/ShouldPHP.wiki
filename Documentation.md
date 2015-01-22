@@ -2,12 +2,7 @@
 * [Basic requirements](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#basic-requirements)
 * [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#insalation)
 * [How it works?](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#how-it-works)
- * [Testing classes and objects](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#testing-classes-and-objects)
-   * [be](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#be)
-     * [equal](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#equal)
-      * [instance](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#instance)
-    * [have](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#have)
-      * [theProperty](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#theproperty)
+* [Assertions](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions)
 
 ## Basic requirements
 To use **ShouldPHP** you must have this requirements:
@@ -23,68 +18,54 @@ After that, put this package in your requirements:
 ## How it works?
 The tests are written with a simple syntax, easy to understand, based in "*should*". Basically "*should be*" and "*should have*". You can test classes, objects, methods, methods arguments and properties.
 
-### 1. Creating an ambient
+### Creating an ambient
 Ambient in **ShouldPHP** are basically test suites. To create an standard ambient you have to instaciate the class ```Gabrieljmj\Should\Ambient\Ambient```. Like that, simply:
 ```php
 use Gabrieljmj\Should\Ambient\Ambient;
 
 $ambient = new Ambient('my_ambient');
 ```
-### 2. Testing classes and objects
-With it you can say what a class should be or should have. You can do that using the method ```theClass```of ```Ambient```.
 
-#### be
+##Assertions
 
-##### equal
-Tests if an object is equal another.
-```php
-$ambient->theClass($obj)->should->be->equal($obj2);
-```
+### Assertions for classes and objects
+| Assert | Arguments | Description |
+| :----- | :-------- | :---------- |
+| *be*.equal | ```object $class[, $message = null]``` | Tests if an object is equal another. |
+| *be*.instance | ```$class[, $message = null]``` | Tests if a object is of the a class or has this class as one of its parents. |
+| *have*.theProperty | ```$property[, $message = null]``` | Tests if a class has certain property. |
 
-##### instance
-Tests if a object is of the a class or has this class as one of its parents.
-```php
-$ambient->theClass('Foo')->should->be->instance('Bar');
-```
+### Assertions for methods
+| Assert | Arguments | Description |
+| :----- | :-------- | :---------- |
+| *be*.visible | ```$as[, $message = null]``` | Tests if the visibility is the same as the determined. Is recommended to use the constants of ```Gabrieljmj\Should\Options\Visibility```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#constants). |
+| *have*.argumentsEqual | ```array $args[, $message = null]``` | Tests if the arguments of the method are equal expected. |
+| *have*.asReturn | ```$return, array $args[, $message = null]``` | Tests if the return of a method is equal expected. |
 
-#### have
+### Assertions for properties
+| Assert | Arguments | Description |
+| :----- | :-------- | :---------- |
+| *be*.equal | ```$value[, $message = null]``` | Tests if a class has a property with a certain value. If the property is not public, the default value will be used. |
 
-##### theProperty
-Tests if a class has certain property.
-```php
-$ambient->theClass('Foo')->should->have->theProperty('bar');
-```
+### Assertions for methods parameters
+| Assert | Arguments | Description |
+| :----- | :-------- | :---------- |
+| *have*.acceptOnly | ```$type[, $message = null]``` | Tests if certain parameter accept determined value type. Recommended to use the contants of ```Gabrieljmj\Should\Options\TypeHinting```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#type-hinting) |
+| *have*.asDefaultValue | ```$value[, $message = null]``` | Tests if certain parameter of a method has the default value equals determined one. |
 
-### Testing methods
-Tests classes methods.
+## Options
 
-#### be
-
-##### visible
-Tests if the visibility is the same as the determined. Is recommended to use the constants of ```Gabrieljmj\Should\Options\Visibility```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#constants).
-
-```php
-$ambient->theMethod('Foo', 'getName')->should->be->visible(Visibility::AS_PUBLIC); // "Foo" is class
-```
-
-##### Constants
+### Constants
 | Constant | What means? |
 | :------- | :---------- |
 | ```Visibility::AS_PUBLIC``` | Public visibility |
 | ```Visibility::AS_PROTECTED``` | Protected visibility |
 | ```Visibility::AS_PRIVATE``` | Private visibility |
 
-#### have
-
-##### argumentsEqual
-Tests if the arguments of the method are equal expected.
-```php
-$ambient->theMethod('Foo', 'setName')->should->have->argumentsEqual(['name']);
-```
-
-##### asReturn
-Tests if the return of a method is equal expected.<br />
-**Arguments:** ```asReturn($return, array $args[, $message = null]);```
-```php
-$ambient->theMethod('Foo', 'removeLetter')->should->have->asReturn('ambo is insane', ['R', 'Rambo is insane']);
-```
+### Type Hinting
+| Constant | What means? |
+| :------- | :---------- |
+| ```TypeHinting::ARR``` | Array type |
+| ```TypeHinting::CALL``` | Callable type |
+| ```TypeHinting::ANYTHING``` | Does not have a determined type |
+| ```TypeHinting::INSTANCE_OF``` | Instance of some class or interface determined by the static method ```TypeHinting::anInstanceOf($class)```. |
