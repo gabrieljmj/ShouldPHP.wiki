@@ -131,8 +131,8 @@ php vendor/bin/should execute shoul.json
 | Local | Description |
 | :---- | :---------- |
 | ```test.php``` | Executes a file that return an instance of an ambient. |
-| ```Test\\UserAmbient``` | Executes all test methods from an ambient custom object. In the console you have to use ```/``` instead ```\```. Like that: ```php vendor/bin/should excute Test/Ambient```. |
-| ```tests/``` | Executes all ambient files of a directory. You have to put ```/``` in the end of the directory name both console and JSON. |
+| ```Test\\UserAmbient``` | Executes all test methods from an ambient custom object. In the console you must to use ```/``` instead ```\```. Like that: ```php vendor/bin/should excute Test/Ambient```. |
+| ```tests/``` | Executes all ambient files of a directory. You must to put ```/``` in the end of the directory name both console and JSON. |
 
 ### Saving the report logs
 To save the report logs, add the option ```-s|--save```to the execution follow by the logs file:
