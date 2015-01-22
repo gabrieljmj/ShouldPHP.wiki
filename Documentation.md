@@ -19,13 +19,46 @@ After that, put this package in your requirements:
 The tests are written with a simple syntax, easy to understand, based in "*should*". Basically "*should be*" and "*should have*". You can test classes, objects, methods, methods arguments and properties.
 
 ### Creating an ambient
-Ambient in **ShouldPHP** are basically test suites. To create an standard ambient you have to instaciate the class ```Gabrieljmj\Should\Ambient\Ambient```. Like that, simply:
+Ambient in **ShouldPHP** are basically test suites. To create a standard ambient you have to instaciate the class ```Gabrieljmj\Should\Ambient\Ambient```. Like that, simply:
 ```php
 use Gabrieljmj\Should\Ambient\Ambient;
 
 $ambient = new Ambient('my_ambient');
 ```
+and have as return in the file the instance:
+```php
+$ambient->theClass('Foo')->should->be->instance('Bar');
+return $ambient;
+```
+You can also create ambients objects extending ```Gabrieljmj\Should\Ambient\Ambient```. It will provides to you all assertion types methods. Each test from ambient must have the preffix ```test```.
+``` php
+use Gabrieljmj\Should\Ambient\Ambient;
+use MyApp\User;
 
+class UserAmbient extends Ambient
+{
+    public function testIfTheGetterForNameReturnsTheCorrectValue()
+    {
+        $name = 'Gabriel';
+        $user = new User();
+        $user->setName($name);
+        
+        $this->theMethod($user, 'getName')->should->have->asReturn($name);
+    }
+}
+```
+
+### Creating an assertion
+All the assertions types are provided by an ambient. You can see an example here:
+```php
+$ambient->theClass('Foo')->should->have->theProperty('bar');
+```
+| Ambient method | Arguments | Description |
+| :------------- | :-------- | :---------- |
+| ```Ambient::theClass``` | ```$class``` | Provides assertions for classes and objects. |
+| ```Ambient::theMethod``` | ```$class, $method``` | Provides assertions for classes methods. |
+| ```Ambient::theParameter``` | ```$class, $method, $parameter``` | Provides assertions for methods parameters. |
+| ```Ambient::theProperty``` | ```$class, $property``` | Provies assertions for classes/objects properties. |
 ##Assertions
 
 ### Assertions for classes and objects
