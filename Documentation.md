@@ -1,6 +1,6 @@
 ## Index
 * [Basic requirements](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#basic-requirements)
-* [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#insalation)
+* [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#instalation)
 * [How it works?](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#how-it-works)
 * [Assertions](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions)
 
