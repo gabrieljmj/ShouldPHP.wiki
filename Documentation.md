@@ -69,6 +69,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 | *be*.equal | ```object $class[, $message = null]``` | Tests if an object is equal another. |
 | *be*.instance | ```$class[, $message = null]``` | Tests if a object is of the a class or has this class as one of its parents. |
 | *have*.theProperty | ```$property[, $message = null]``` | Tests if a class has certain property. |
+| *have*.theMethod | ```$method[, $message = null]``` | Tests if a class has certain method. |
 
 ### Assertions for methods
 | Assert | Arguments | Description |
