@@ -128,7 +128,7 @@ The ```should.json``` is a collection of tests, where you can indicate what test
 ```
 **Console:**
 ```
-php vendor/bin/should execute shoul.json
+php vendor/bin/should execute should.json
 ```
 
 #### Explaining by the example
