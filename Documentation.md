@@ -91,7 +91,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 
 ## Options
 
-### Constants
+### Visibility
 | Constant | What means? |
 | :------- | :---------- |
 | ```Visibility::AS_PUBLIC``` | Public visibility |
