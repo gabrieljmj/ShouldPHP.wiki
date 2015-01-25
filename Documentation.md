@@ -74,7 +74,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 ### Assertions for methods
 | Assert | Arguments | Description |
 | :----- | :-------- | :---------- |
-| *be*.visible | ```$as[, $message = null]``` | Tests if the visibility is the same as the determined. Is recommended to use the constants of ```Gabrieljmj\Should\Options\Visibility```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#constants). |
+| *be*.visible | ```$as[, $message = null]``` | Tests if the visibility is the same as the determined. Is recommended to use the constants of ```Gabrieljmj\Should\Options\Visibility```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#visibility). |
 | *have*.argumentsEqual | ```array $args[, $message = null]``` | Tests if the arguments of the method are equal expected. |
 | *have*.asReturn | ```$return, array $args[, $message = null]``` | Tests if the return of a method is equal expected. |
 
