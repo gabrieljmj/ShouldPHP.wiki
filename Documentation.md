@@ -2,9 +2,20 @@
 * [Basic requirements](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#basic-requirements)
 * [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#instalation)
 * [How it works?](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#how-it-works)
+ * [Creating aambient](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#creating-an-ambient)
+ * [Creating an assertion](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#creating-an-assertion)
 * [Assertions](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions)
+ * [Assertions for classes and objects](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions-for-classes-and-objects)
+ * [Assertions for methods](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions-for-methods)
+ * [Assertions for properties](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions-for-properties)
+ * [Assertions for methods parameters](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions-for-methods-parameters)
 * [Options](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#options)
+ * [Visibility](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#visibility)
+ * [Type Hinting](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#type-hinting)
 * [Executing tests](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#executing-tests)
+ * [should.json](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#shouldjson)
+ * [Explaining by the example](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#explaining-by-the-example)
+ * [Saving the report logs](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#saving-the-report-logs)
 
 ## Basic requirements
 To use **ShouldPHP** you must have this requirements:
