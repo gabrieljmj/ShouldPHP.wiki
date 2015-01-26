@@ -2,7 +2,7 @@
 * [Basic requirements](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#basic-requirements)
 * [Instalation](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#instalation)
 * [How it works?](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#how-it-works)
- * [Creating aambient](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#creating-an-ambient)
+ * [Creating an ambient](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#creating-an-ambient)
  * [Creating an assertion](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#creating-an-assertion)
 * [Assertions](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions)
  * [Assertions for classes and objects](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#assertions-for-classes-and-objects)
