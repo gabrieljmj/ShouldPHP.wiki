@@ -93,6 +93,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 | Assert | Arguments | Description |
 | :----- | :-------- | :---------- |
 | *be*.equal | ```$value[, $message = null]``` | Tests if a class has a property with a certain value. If the property is not public, the default value will be used. |
+| *be*.visible | ```$as[, $message = null]``` | Tests if the visibility is the same as the determined. Is recommended to use the constants of ```Gabrieljmj\Should\Options\Visibility```. Check it [here](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#visibility). |
 
 ### Assertions for methods parameters
 | Assert | Arguments | Description |
