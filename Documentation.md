@@ -114,7 +114,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 | :------- | :---------- |
 | ```TypeHinting::ARR``` | Array type |
 | ```TypeHinting::CALL``` | Callable type |
-| ```TypeHinting::ANYTHING``` | Does not have a determined type |
+| ```TypeHinting::VARIADIC``` | Variadic type |
 | ```TypeHinting::INSTANCE_OF``` | Instance of some class or interface determined by the static method ```TypeHinting::anInstanceOf($class)```. |
 
 ## Executing tests
