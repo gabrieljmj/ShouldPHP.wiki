@@ -128,7 +128,7 @@ php vendor/bin/should excute test.php
 *Yes, I use Windows. Judge me.*
 
 #### should.json
-The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The file, in the truth, may have any name, but have to be JSON and to have ```ambients``` index. 
+The ```should.json``` is a collection of tests, where you can indicate what tests should be executed. The file, in the truth, may have any name, but have to be JSON and to have ```ambients``` index.
 ```json
 {
     "ambients": [
@@ -138,6 +138,26 @@ The ```should.json``` is a collection of tests, where you can indicate what test
     ]
 }
 ```
+
+#### Rules
+You can define rules for the execution tests like just test files from a directory with certain suffix or preffix. To it, indicate the rules on JSON file.
+```json
+"rules": {
+    "directory": {
+        "suffix": [
+            "Test.php"
+        ]
+    }
+}
+```
+
+#### Rules list
+
+| Rule | Category | What means? |
+| :--- | :------- | :---------- |
+| Suffix | Directory | Execute all ambient files with determined suffix in the name. |
+| Preffix | Directory | Execute all ambient files with determined preffix in the name. |
+
 **Console:**
 ```
 php vendor/bin/should execute should.json
