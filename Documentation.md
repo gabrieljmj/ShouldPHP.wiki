@@ -175,3 +175,6 @@ To save the report logs, add the option ```-s|--save```to the execution follow b
 ```
 php vendor/bin/should execute should.json -s "tests.log"
 ``` 
+### Showing the report with console colors
+Add the option ```-c|--colors```:
+php vendor/bin/should execute should.json -c
