@@ -178,6 +178,6 @@ php vendor/bin/should execute should.json -s "tests.log"
 ``` 
 ### Showing the report with console colors
 Add the option ```-c|--colors```:
-```
+```console
 php vendor/bin/should execute should.json -c
 ``` 
