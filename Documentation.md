@@ -16,6 +16,7 @@
  * [should.json](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#shouldjson)
  * [Explaining by the example](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#explaining-by-the-example)
  * [Saving the report logs](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#saving-the-report-logs)
+ * [Showing the report with console colors](https://github.com/GabrielJMJ/ShouldPHP/wiki/Documentation#showing-the report-with-console-colors)
 
 ## Basic requirements
 To use **ShouldPHP** you must have this requirements:
