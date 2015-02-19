@@ -160,7 +160,7 @@ You can define rules for the execution tests like just test files from a directo
 | Preffix | Directory | Execute all ambient files with determined preffix in the name. |
 
 **Console:**
-```
+```console
 php vendor/bin/should execute should.json
 ```
 
@@ -173,7 +173,7 @@ php vendor/bin/should execute should.json
 
 ### Saving the report logs
 To save the report logs, add the option ```-s|--save```to the execution follow by the logs file:
-```
+```console
 php vendor/bin/should execute should.json -s "tests.log"
 ``` 
 ### Showing the report with console colors
