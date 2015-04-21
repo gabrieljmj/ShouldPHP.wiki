@@ -123,7 +123,7 @@ $ambient->theClass('Foo')->should->have->theProperty('bar');
 
 The execetion of all tests are made with a console command. After executing, in the console will appear a little report. If some test fail, the report will explain why.
 ```
-php vendor/bin/should excute test.php
+vendor/bin/should excute test.php
 ```
 <div style="text-align: center;"><img src="http://i.imgur.com/1n9zBaP.png"/></div>
 *Yes, I use Windows. Judge me.*
