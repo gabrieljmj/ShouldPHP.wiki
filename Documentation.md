@@ -156,8 +156,8 @@ You can define rules for the execution tests like just test files from a directo
 
 | Rule | Category | What means? |
 | :--- | :------- | :---------- |
-| Suffix | Directory | Execute all ambient files with determined suffix in the name. |
-| Preffix | Directory | Execute all ambient files with determined preffix in the name. |
+| Sufix | Directory | Execute all ambient files with determined sufix in the name. |
+| Prefix | Directory | Execute all ambient files with determined prefix in the name. |
 
 **Console:**
 ```console
